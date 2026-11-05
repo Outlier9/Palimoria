@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <style>
+      .title{font:700 34px 'Noto Sans SC','PingFang SC',sans-serif;fill:#273136}.sub{font:400 16px 'Noto Sans SC','PingFang SC',sans-serif;fill:#5a666a}.zone{font:700 18px 'Noto Sans SC','PingFang SC',sans-serif;fill:#273136}.label{font:500 14px 'Noto Sans SC','PingFang SC',sans-serif;fill:#354146}.small{font:400 12px 'Noto Sans SC','PingFang SC',sans-serif;fill:#5a666a}.dim{font:600 12px 'IBM Plex Mono','SFMono-Regular',monospace;fill:#52655f}
+    </style>
+    <marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#9b7a3f"/></marker>
+  </defs>
+  <rect width="1600" height="1000" fill="#f4f5f2"/>
+  <text x="70" y="62" class="title">停滞钟城｜巨钟可见性与导航构图 v0.1</text>
+  <text x="70" y="91" class="sub">巨钟不是持续占屏的背景图；通过遮挡、重现和尺度增长形成导航节奏</text>
+
+  <!-- plan strip -->
+  <rect x="70" y="125" width="1460" height="270" fill="#eef0ed" stroke="#9aa4a2"/>
+  <path d="M125 300C260 300 300 255 420 280S610 310 735 250S925 225 1045 250S1250 235 1430 190" fill="none" stroke="#713a3d" stroke-width="7"/>
+  <circle cx="1430" cy="190" r="58" fill="#e1d9c9" stroke="#9b7a3f" stroke-width="5"/>
+  <text x="1390" y="274" class="zone">巨钟塔</text>
+  <g stroke="#9b7a3f" stroke-width="2" marker-end="url(#arr)">
+    <line x1="170" y1="290" x2="1374" y2="200"/><line x1="520" y1="287" x2="1374" y2="200"/><line x1="755" y1="245" x2="1374" y2="200"/><line x1="1015" y1="245" x2="1374" y2="200"/><line x1="1260" y1="230" x2="1374" y2="200"/>
+  </g>
+  <!-- blockers -->
+  <rect x="330" y="170" width="130" height="150" fill="#596572" opacity="0.85"/><rect x="860" y="150" width="125" height="140" fill="#596572" opacity="0.85"/>
+  <text x="348" y="342" class="small">Z02 建筑遮挡</text><text x="866" y="315" class="small">Z04 桥塔遮挡</text>
+  <g fill="#273136"><circle cx="170" cy="290" r="10"/><circle cx="520" cy="287" r="10"/><circle cx="755" cy="245" r="10"/><circle cx="1015" cy="245" r="10"/><circle cx="1260" cy="230" r="10"/></g>
+  <text x="145" y="330" class="dim">V01</text><text x="494" y="327" class="dim">V03</text><text x="730" y="285" class="dim">V04</text><text x="990" y="285" class="dim">V05</text><text x="1235" y="270" class="dim">V06</text>
+
+  <!-- view cards -->
+  <g transform="translate(70 440)">
+    <rect width="274" height="420" fill="#e5e0d5" stroke="#9aa4a2"/>
+    <rect x="0" y="0" width="274" height="48" fill="#713a3d"/><text x="18" y="31" class="zone" fill="#fff">V01 · 东门首次揭示</text>
+    <path d="M0 340L60 250L105 285L155 205L220 270L274 225V370H0Z" fill="#596572" opacity="0.65"/>
+    <path d="M20 350V120Q60 55 100 120V350" fill="none" stroke="#3e494e" stroke-width="22"/>
+    <circle cx="205" cy="132" r="48" fill="#e1d9c9" stroke="#9b7a3f" stroke-width="4"/>
+    <text x="16" y="389" class="small">目标：完整读出钟面与城市层级</text><text x="16" y="410" class="dim">建议占画面高度 12–16%</text>
+  </g>
+  <g transform="translate(365 440)">
+    <rect width="274" height="420" fill="#e5e0d5" stroke="#9aa4a2"/>
+    <rect x="0" y="0" width="274" height="48" fill="#596572"/><text x="18" y="31" class="zone" fill="#fff">V02 · 街区主动遮挡</text>
+    <path d="M0 350V125H105V350M170 350V85H274V350" fill="#596572"/>
+    <path d="M105 350L135 230L170 350" fill="#c9c0aa"/>
+    <circle cx="140" cy="103" r="38" fill="#e1d9c9" stroke="#9b7a3f" stroke-width="4" opacity="0.22"/>
+    <text x="16" y="389" class="small">目标：让生活街区暂时取代地标</text><text x="16" y="410" class="dim">钟面不可见 / 塔冠可选</text>
+  </g>
+  <g transform="translate(660 440)">
+    <rect width="274" height="420" fill="#e5e0d5" stroke="#9aa4a2"/>
+    <rect x="0" y="0" width="274" height="48" fill="#52655f"/><text x="18" y="31" class="zone" fill="#fff">V03 · 巷口重新获得</text>
+    <path d="M0 350V95H75V350M215 350V130H274V350" fill="#596572"/>
+    <path d="M75 350L115 275L165 295L215 350" fill="#c9c0aa"/>
+    <circle cx="175" cy="126" r="46" fill="#e1d9c9" stroke="#9b7a3f" stroke-width="4"/>
+    <text x="16" y="389" class="small">目标：确认方向而非制造第二次揭示</text><text x="16" y="410" class="dim">建议占画面高度 10–14%</text>
+  </g>
+  <g transform="translate(955 440)">
+    <rect width="274" height="420" fill="#e5e0d5" stroke="#9aa4a2"/>
+    <rect x="0" y="0" width="274" height="48" fill="#596572"/><text x="18" y="31" class="zone" fill="#fff">V04/05 · 庭院与主桥</text>
+    <path d="M0 330L80 260L135 285L210 230L274 285V370H0Z" fill="#596572" opacity="0.65"/>
+    <path d="M0 205Q137 125 274 205" fill="none" stroke="#3e494e" stroke-width="18"/>
+    <circle cx="192" cy="115" r="64" fill="#e1d9c9" stroke="#9b7a3f" stroke-width="5"/>
+    <text x="16" y="389" class="small">目标：钟面变大，桥梁仍说明上行路线</text><text x="16" y="410" class="dim">建议占画面高度 18–25%</text>
+  </g>
+  <g transform="translate(1250 440)">
+    <rect width="280" height="420" fill="#e5e0d5" stroke="#9aa4a2"/>
+    <rect x="0" y="0" width="280" height="48" fill="#713a3d"/><text x="18" y="31" class="zone" fill="#fff">V06 · 钟塔前庭抵达</text>
+    <path d="M0 350L60 270L125 300L200 245L280 315V370H0Z" fill="#596572" opacity="0.72"/>
+    <circle cx="150" cy="125" r="105" fill="#e1d9c9" stroke="#9b7a3f" stroke-width="6"/>
+    <rect x="112" y="220" width="76" height="150" fill="#596572"/>
+    <text x="16" y="389" class="small">目标：压迫尺度与明确抵达</text><text x="16" y="410" class="dim">建议占画面高度 35–50%</text>
+  </g>
+
+  <rect x="70" y="895" width="1460" height="55" fill="#eef0ed" stroke="#9aa4a2"/>
+  <text x="92" y="920" class="label">验收：</text><text x="148" y="920" class="small">使用当前 2 m 角色、7 m 跟随相机逐点截图；钟面中心不应持续位于画面正中，遮挡必须由建筑逻辑产生。</text>
+  <text x="92" y="941" class="label">待定：</text><text x="148" y="941" class="small">实际 FOV、镜头碰撞和钟盘最终直径会改变占屏比例，Unity 实测后修订为 v1.0。</text>
+  <text x="1320" y="939" class="dim">CC-1B-VIS-001 / REV 0.1</text>
+</svg>

@@ -1,0 +1,12 @@
+Clock City blockout automated metrics
+Unity: 6000.3.23f1
+Camera vertical FOV: 60 degrees
+Route length: 391.4 m
+Estimated continuous walk time at 7.0 m/s: 55.9 s
+
+Per-zone estimates:
+Z01: 59.2 m / 8.5 s
+Z02: 111.5 m / 15.9 s
+Z03: 73.9 m / 10.6 s
+Z04: 122.8 m / 17.5 s
+Z05: 24.0 m / 3.4 s

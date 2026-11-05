@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="2300" viewBox="0 0 2400 2300">
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#dfe3e0" stroke-width="1"/></pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#713a3d"/></marker>
+    <style>
+      .title{font:700 40px 'Noto Sans SC','PingFang SC',sans-serif;fill:#273136}.sub{font:400 17px 'Noto Sans SC','PingFang SC',sans-serif;fill:#5a666a}.zone{font:700 25px 'Noto Sans SC','PingFang SC',sans-serif;fill:#273136}.head{font:700 16px 'Noto Sans SC','PingFang SC',sans-serif;fill:#fff}.label{font:500 13px 'Noto Sans SC','PingFang SC',sans-serif;fill:#354146}.small{font:400 11px 'Noto Sans SC','PingFang SC',sans-serif;fill:#5a666a}.dim{font:600 11px 'IBM Plex Mono','SFMono-Regular',monospace;fill:#52655f}.wall{fill:#596572}.play{fill:#e8e1d3;stroke:#6f7778;stroke-width:2}.semi{fill:#91a9a4;opacity:.55;stroke:#52655f;stroke-width:2}.route{fill:none;stroke:#713a3d;stroke-width:7;stroke-linecap:round;marker-end:url(#arrow)}.reserve{fill:none;stroke:#596572;stroke-width:4;stroke-dasharray:8 6}.water{fill:#b8d0d0;stroke:#607b78;stroke-width:2}
+    </style>
+  </defs>
+  <rect width="2400" height="2300" fill="#f4f5f2"/>
+  <text x="70" y="62" class="title">停滞钟城｜五区关键空间施工图集 v0.1</text>
+  <text x="70" y="96" class="sub">每行依次为平面、主立面、纵剖面 · 单位 m · 用于 Unity 灰盒与阶段 1D 模块拆分</text>
+  <g transform="translate(70 125)">
+    <rect width="2260" height="55" fill="#273136"/>
+    <text x="20" y="35" class="head" fill="#fff">区域与核心任务</text><text x="340" y="35" class="head" fill="#fff">平面 PLAN</text><text x="1080" y="35" class="head" fill="#fff">主立面 ELEVATION</text><text x="1790" y="35" class="head" fill="#fff">纵剖面 SECTION</text>
+  </g>
+
+  <!-- Z01 -->
+  <g transform="translate(70 195)">
+    <rect width="2260" height="390" fill="#f8f8f5" stroke="#9aa4a2"/>
+    <rect width="290" height="390" fill="#713a3d" opacity=".12"/>
+    <text x="22" y="42" class="zone">Z01 东门入口庭院</text><text x="22" y="73" class="label">首次揭示 · 尺度校准</text>
+    <text x="22" y="112" class="small">包络 52 × 42</text><text x="22" y="134" class="small">可玩 44 × 34 / Y 0</text><text x="22" y="156" class="small">主拱 8 × 10 / 进深 6</text>
+    <text x="22" y="205" class="label">特殊：覆写牌匾、主锁石</text><text x="22" y="229" class="label">复用：门楼、城墙、胸墙</text><text x="22" y="270" class="small">进入后左转约 30°，</text><text x="22" y="290" class="small">先见巨钟，再读出出口。</text>
+    <!-- plan -->
+    <g transform="translate(320 24)">
+      <rect width="700" height="342" fill="url(#grid)" stroke="#9aa4a2"/>
+      <rect x="105" y="55" width="490" height="235" class="play"/>
+      <rect x="105" y="55" width="135" height="85" class="wall"/><rect x="460" y="55" width="135" height="85" class="wall"/>
+      <rect x="260" y="245" width="180" height="70" class="wall"/><rect x="320" y="245" width="60" height="70" fill="#f4f5f2"/>
+      <path d="M350 332V270C350 220 320 190 285 165" class="route"/>
+      <path d="M112 180H52" class="reserve"/><text x="10" y="173" class="small">城墙步道</text>
+      <circle cx="350" cy="208" r="7" fill="#9b7a3f"/><text x="365" y="212" class="small">V01 揭示点</text>
+      <text x="272" y="336" class="dim">S 入口 8m</text><text x="155" y="165" class="dim">NW 出口 5m</text>
+      <path d="M85 300H250M85 294V306M250 294V306" stroke="#52655f"/><text x="145" y="320" class="dim">44 m</text>
+    </g>
+    <!-- elevation -->
+    <g transform="translate(1040 24)">
+      <rect width="680" height="342" fill="url(#grid)" stroke="#9aa4a2"/>
+      <rect x="70" y="80" width="150" height="230" class="wall"/><rect x="460" y="80" width="150" height="230" class="wall"/>
+      <path d="M220 310V170Q340 35 460 170V310" fill="none" stroke="#596572" stroke-width="45"/>
+      <rect x="315" y="120" width="50" height="18" fill="#c9c0aa"/><text x="285" y="105" class="small">覆写牌匾</text>
+      <line x1="40" y1="310" x2="640" y2="310" stroke="#273136" stroke-width="3"/>
+      <text x="300" y="334" class="dim">净宽 8 / 净高 10 / 门楼高 16</text>
+    </g>
+    <!-- section -->
+    <g transform="translate(1740 24)">
+      <rect width="500" height="342" fill="url(#grid)" stroke="#9aa4a2"/>
+      <path d="M20 292H170V275H330V255H480" fill="none" stroke="#713a3d" stroke-width="8"/>
+      <rect x="90" y="110" width="110" height="182" class="wall"/><path d="M115 292V205Q145 165 175 205V292" fill="#f4f5f2"/>
+      <path d="M205 170L445 65" stroke="#9b7a3f" stroke-width="2" stroke-dasharray="6 5"/><circle cx="445" cy="65" r="35" fill="#e1d9c9" stroke="#9b7a3f" stroke-width="4"/>
+      <text x="24" y="325" class="small">门外 8m 缓冲</text><text x="300" y="325" class="small">门内 8m 镜头展开</text>
+    </g>
+  </g>
+
+  <!-- Z02 -->
+  <g transform="translate(70 600)">
+    <rect width="2260" height="390" fill="#f8f8f5" stroke="#9aa4a2"/>
+    <rect width="290" height="390" fill="#9b7a3f" opacity=".13"/>
+    <text x="22" y="42" class="zone">Z02 下层维修街区</text><text x="22" y="73" class="label">生活尺度 · 遮挡与重现</text>
+    <text x="22" y="112" class="small">包络 72 × 86 / Y 4–8</text><text x="22" y="134" class="small">主街 4 / 支路 2.5</text><text x="22" y="156" class="small">建筑高 8 / 12 / 16</text>
+    <text x="22" y="205" class="label">特殊：维修工坊、校时台</text><text x="22" y="229" class="label">复用：立面、转角、门廊</text><text x="22" y="270" class="small">两次折转；第一次遮钟，</text><text x="22" y="290" class="small">第二次从巷口重新获得。</text>
+    <g transform="translate(320 24)">
+      <rect width="700" height="342" fill="url(#grid)" stroke="#9aa4a2"/>
+      <path d="M330 330L300 260L230 210L275 145L390 125L485 70" fill="none" stroke="#e8e1d3" stroke-width="46"/>
+      <path d="M330 330L300 260L230 210L275 145L390 125L485 70" class="route"/>
+      <g class="wall"><rect x="80" y="165" width="115" height="100"/><rect x="205" y="260" width="90" height="65"/><rect x="345" y="205" width="145" height="100"/><rect x="470" y="90" width="120" height="85"/><rect x="260" y="45" width="100" height="75"/></g>
+      <path d="M230 210C130 190 115 95 260 82" fill="none" stroke="#9b7a3f" stroke-width="5" stroke-dasharray="8 6"/>
+      <text x="82" y="80" class="small">38m 回环支路</text><text x="500" y="55" class="dim">至 Z03 / 小拱 4×5</text>
+      <circle cx="275" cy="145" r="7" fill="#9b7a3f"/><text x="286" y="145" class="small">重新见钟</text>
+    </g>
+    <g transform="translate(1040 24)">
+      <rect width="680" height="342" fill="url(#grid)" stroke="#9aa4a2"/>
+      <line x1="30" y1="310" x2="650" y2="310" stroke="#273136" stroke-width="3"/>
+      <g class="wall"><rect x="45" y="150" width="120" height="160"/><rect x="175" y="90" width="150" height="220"/><rect x="355" y="190" width="100" height="120"/><rect x="470" y="130" width="165" height="180"/></g>
+      <g fill="#f4f5f2"><rect x="75" y="250" width="32" height="60"/><rect x="215" y="245" width="38" height="65"/><rect x="505" y="245" width="38" height="65"/></g>
+      <path d="M0 250Q340 210 680 235" fill="none" stroke="#713a3d" stroke-width="5"/>
+      <text x="50" y="334" class="dim">8m</text><text x="200" y="334" class="dim">16m</text><text x="370" y="334" class="dim">12m</text><text x="500" y="334" class="dim">12m</text>
+    </g>
+    <g transform="translate(1740 24)">
+      <rect width="500" height="342" fill="url(#grid)" stroke="#9aa4a2"/>
+      <path d="M20 300L150 285L260 255L360 220L480 205" fill="none" stroke="#713a3d" stroke-width="8"/>
+      <g class="wall" opacity=".75"><rect x="60" y="170" width="90" height="115"/><rect x="190" y="110" width="110" height="150"/><rect x="370" y="95" width="90" height="120"/></g>
+      <path d="M255 255V205Q290 160 325 205V235" fill="none" stroke="#596572" stroke-width="14"/>
+      <text x="220" y="185" class="small">出口低拱</text><text x="30" y="325" class="dim">Y4</text><text x="440" y="230" class="dim">Y8</text>
+    </g>
+  </g>
+
+  <!-- Z03 -->
+  <g transform="translate(70 1005)">
+    <rect width="2260" height="390" fill="#f8f8f5" stroke="#9aa4a2"/>
+    <rect width="290" height="390" fill="#52655f" opacity=".13"/>
+    <text x="22" y="42" class="zone">Z03 中央积水庭院</text><text x="22" y="73" class="label">最大展开 · 上行路线确认</text>
+    <text x="22" y="112" class="small">包络 56 × 50 / Y 12</text><text x="22" y="134" class="small">连续平地 ≥28 × 24</text><text x="22" y="156" class="small">浅水 18 × 12</text>
+    <text x="22" y="205" class="label">特殊：排水塔、浅水面</text><text x="22" y="229" class="label">复用：地砖、连廊、楼梯</text><text x="22" y="270" class="small">浅水偏心，避免通用圆形</text><text x="22" y="290" class="small">广场，并释放干燥平地。</text>
+    <g transform="translate(320 24)">
+      <rect width="700" height="342" fill="url(#grid)" stroke="#9aa4a2"/>
+      <rect x="100" y="45" width="500" height="260" rx="10" class="play"/>
+      <rect x="115" y="70" width="55" height="75" class="wall"/><circle cx="142" cy="68" r="25" fill="#9b7a3f" opacity=".55"/>
+      <rect x="205" y="135" width="230" height="145" fill="none" stroke="#52655f" stroke-dasharray="7 5"/><text x="245" y="212" class="small">连续平地 28 × 24</text>
+      <ellipse cx="425" cy="160" rx="90" ry="55" class="water"/>
+      <rect x="300" y="45" width="100" height="30" fill="#596572"/><path d="M350 330V270C350 230 380 210 405 190" class="route"/>
+      <path d="M600 165H670" class="reserve"/><text x="585" y="150" class="small">未来接口</text>
+      <text x="310" y="35" class="dim">北出口楼梯 8m</text><text x="290" y="326" class="dim">南入口 4×5</text>
+    </g>
+    <g transform="translate(1040 24)">
+      <rect width="680" height="342" fill="url(#grid)" stroke="#9aa4a2"/>
+      <line x1="30" y1="310" x2="650" y2="310" stroke="#273136" stroke-width="3"/>
+      <rect x="60" y="115" width="85" height="195" class="wall"/><circle cx="102" cy="105" r="38" fill="#9b7a3f" opacity=".5"/>
+      <path d="M190 310V205Q240 145 290 205V310" fill="none" stroke="#596572" stroke-width="20"/>
+      <path d="M380 310L470 250H620" fill="none" stroke="#713a3d" stroke-width="8"/>
+      <path d="M300 145Q450 80 650 135" fill="none" stroke="#596572" stroke-width="17"/>
+      <circle cx="570" cy="75" r="42" fill="#e1d9c9" stroke="#9b7a3f" stroke-width="4"/>
+      <text x="35" y="334" class="dim">排水塔 18m</text><text x="470" y="334" class="dim">楼梯至 Y16</text>
+    </g>
+    <g transform="translate(1740 24)">
+      <rect width="500" height="342" fill="url(#grid)" stroke="#9aa4a2"/>
+      <path d="M20 285H300L420 225H480" fill="none" stroke="#713a3d" stroke-width="8"/>
+      <ellipse cx="190" cy="282" rx="95" ry="10" class="water"/><path d="M70 285V220Q100 180 130 220V285" fill="none" stroke="#596572" stroke-width="14"/>
+      <path d="M330 180Q400 145 470 180" fill="none" stroke="#596572" stroke-width="16"/>
+      <text x="130" y="320" class="dim">Y12 浅水 0.05–0.12</text><text x="410" y="250" class="dim">Y16</text>
+    </g>
+  </g>
+
+  <!-- Z04 -->
+  <g transform="translate(70 1410)">
+    <rect width="2260" height="390" fill="#f8f8f5" stroke="#9aa4a2"/>
+    <rect width="290" height="390" fill="#596572" opacity=".14"/>
+    <text x="22" y="42" class="zone">Z04 上层交错桥区</text><text x="22" y="73" class="label">垂直奇观 · 一处道路悖论</text>
+    <text x="22" y="112" class="small">包络 96 × 128 / Y 20–32</text><text x="22" y="134" class="small">主桥净宽 6</text><text x="22" y="156" class="small">平台 12×12 / 回望 16×14</text>
+    <text x="22" y="205" class="label">特殊：悖论遮挡塔</text><text x="22" y="229" class="label">复用：桥、桥墩、女儿墙</text><text x="22" y="270" class="small">两段独立桥藏在塔后，</text><text x="22" y="290" class="small">玩家脚下空间保持正常。</text>
+    <g transform="translate(320 24)">
+      <rect width="700" height="342" fill="url(#grid)" stroke="#9aa4a2"/>
+      <path d="M80 300L250 230L365 170L555 80" fill="none" stroke="#e8e1d3" stroke-width="48"/>
+      <path d="M80 300L250 230L365 170L555 80" class="route"/>
+      <rect x="215" y="195" width="90" height="90" class="play"/><rect x="505" y="45" width="120" height="105" class="play"/>
+      <rect x="335" y="95" width="90" height="120" class="wall"/>
+      <path d="M255 240L500 250" class="reserve"/><text x="420" y="270" class="small">封闭横桥</text>
+      <path d="M120 90L335 130M425 120L640 48" fill="none" stroke="#9b7a3f" stroke-width="10" stroke-dasharray="14 8"/>
+      <text x="70" y="72" class="small">远景桥段 A</text><text x="550" y="35" class="small">远景桥段 B</text>
+      <circle cx="250" cy="230" r="8" fill="#9b7a3f"/><text x="270" y="220" class="small">悖论成立镜头</text>
+    </g>
+    <g transform="translate(1040 24)">
+      <rect width="680" height="342" fill="url(#grid)" stroke="#9aa4a2"/>
+      <path d="M30 290Q180 220 330 270" fill="none" stroke="#596572" stroke-width="28"/>
+      <rect x="295" y="80" width="95" height="230" class="wall"/>
+      <path d="M70 115Q190 70 300 120M390 75Q500 25 650 70" fill="none" stroke="#9b7a3f" stroke-width="16" stroke-dasharray="18 8"/>
+      <path d="M390 250Q500 190 650 220" fill="none" stroke="#596572" stroke-width="24"/>
+      <text x="245" y="62" class="small">遮挡塔掩盖两段桥接景端</text><text x="30" y="334" class="dim">主桥女儿墙 1.2 / 总宽约 7.2</text>
+    </g>
+    <g transform="translate(1740 24)">
+      <rect width="500" height="342" fill="url(#grid)" stroke="#9aa4a2"/>
+      <path d="M20 300L145 260L250 215L375 150L480 125" fill="none" stroke="#713a3d" stroke-width="9"/>
+      <g fill="#596572"><rect x="90" y="260" width="22" height="60"/><rect x="225" y="215" width="22" height="105"/><rect x="350" y="150" width="22" height="170"/></g>
+      <path d="M45 115Q160 65 270 110M300 85Q390 45 480 75" fill="none" stroke="#9b7a3f" stroke-width="11" stroke-dasharray="15 8"/>
+      <text x="20" y="327" class="dim">Y20</text><text x="225" y="205" class="dim">Y26</text><text x="440" y="145" class="dim">Y32</text><text x="335" y="53" class="dim">远景 Y44–52</text>
+    </g>
+  </g>
+
+  <!-- Z05 -->
+  <g transform="translate(70 1815)">
+    <rect width="2260" height="390" fill="#f8f8f5" stroke="#9aa4a2"/>
+    <rect width="290" height="390" fill="#713a3d" opacity=".12"/>
+    <text x="22" y="42" class="zone">Z05 巨钟塔前庭</text><text x="22" y="73" class="label">庄重抵达 · 钟塔近距尺度</text>
+    <text x="22" y="112" class="small">包络 68 × 58 / Y 36</text><text x="22" y="134" class="small">前庭 60 × 46</text><text x="22" y="156" class="small">塔基 44 × 36</text>
+    <text x="22" y="205" class="label">特殊：塔基、塔门、钟体</text><text x="22" y="229" class="label">复用：大拱、胸墙、楼梯</text><text x="22" y="270" class="small">轴线稳定但铺装略偏心，</text><text x="22" y="290" class="small">避免成为通用宫殿广场。</text>
+    <g transform="translate(320 24)">
+      <rect width="700" height="342" fill="url(#grid)" stroke="#9aa4a2"/>
+      <rect x="95" y="55" width="510" height="245" class="play"/>
+      <rect x="205" y="20" width="290" height="110" class="wall"/><rect x="315" y="82" width="70" height="48" fill="#f4f5f2"/>
+      <rect x="245" y="245" width="210" height="55" class="wall"/><rect x="320" y="245" width="60" height="55" fill="#f4f5f2"/>
+      <path d="M350 330V260V160V105" class="route"/>
+      <path d="M205 80H120M495 80H580" class="reserve"/>
+      <rect x="120" y="210" width="105" height="65" class="semi"/><text x="118" y="202" class="small">回望平台</text>
+      <path d="M365 230L430 130" stroke="#607b78" stroke-width="10" opacity=".6"/><text x="438" y="158" class="small">偏心铺装／水沟</text>
+      <text x="268" y="16" class="dim">钟塔基座 44 × 36</text><text x="278" y="338" class="dim">门楼 8 × 10</text>
+    </g>
+    <g transform="translate(1040 24)">
+      <rect width="680" height="342" fill="url(#grid)" stroke="#9aa4a2"/>
+      <rect x="145" y="80" width="390" height="230" class="wall"/>
+      <path d="M290 310V220Q340 160 390 220V310" fill="#f4f5f2"/>
+      <circle cx="340" cy="75" r="105" fill="#e1d9c9" stroke="#9b7a3f" stroke-width="6"/>
+      <line x1="340" y1="75" x2="340" y2="10" stroke="#273136" stroke-width="6"/><line x1="340" y1="75" x2="285" y2="48" stroke="#273136" stroke-width="6"/>
+      <line x1="40" y1="310" x2="640" y2="310" stroke="#273136" stroke-width="3"/>
+      <text x="245" y="334" class="dim">塔门 6 × 9 / 钟盘 Ø32</text>
+    </g>
+    <g transform="translate(1740 24)">
+      <rect width="500" height="342" fill="url(#grid)" stroke="#9aa4a2"/>
+      <path d="M20 300H480" stroke="#713a3d" stroke-width="8"/><rect x="345" y="95" width="120" height="205" class="wall"/>
+      <circle cx="405" cy="70" r="72" fill="#e1d9c9" stroke="#9b7a3f" stroke-width="5"/>
+      <circle cx="90" cy="284" r="7" fill="#273136"/><rect x="84" y="291" width="12" height="16" fill="#273136"/>
+      <path d="M90 284L405 70" stroke="#9b7a3f" stroke-width="2" stroke-dasharray="6 5"/>
+      <path d="M90 320H345M90 314V326M345 314V326" stroke="#52655f"/><text x="190" y="339" class="dim">主观察距离 34–46</text>
+      <text x="300" y="42" class="dim">钟心 Y≈86</text>
+    </g>
+  </g>
+
+  <text x="70" y="2260" class="small">图纸边界：本图锁定空间关系和第一版尺寸，不代表最终建筑造型、材质细节或已完成 Unity 镜头验证。</text>
+  <text x="1900" y="2260" class="dim">DRAWING CC-1C-ATLAS-001 / REV 0.1 / 2026-11-05</text>
+</svg>

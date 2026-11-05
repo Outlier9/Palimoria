@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1100" viewBox="0 0 1600 1100">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ced3d1" stroke-width="1"/>
+    </pattern>
+    <pattern id="minorGrid" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M8 0H0V8" fill="none" stroke="#e8ebe9" stroke-width="0.7"/>
+    </pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#713a3d"/>
+    </marker>
+    <style>
+      .title{font:700 34px 'Noto Sans SC','PingFang SC',sans-serif;fill:#273136}
+      .subtitle{font:400 16px 'Noto Sans SC','PingFang SC',sans-serif;fill:#5a666a}
+      .zone{font:700 20px 'Noto Sans SC','PingFang SC',sans-serif;fill:#273136}
+      .label{font:500 15px 'Noto Sans SC','PingFang SC',sans-serif;fill:#354146}
+      .small{font:400 13px 'Noto Sans SC','PingFang SC',sans-serif;fill:#5a666a}
+      .dim{font:600 12px 'IBM Plex Mono','SFMono-Regular',monospace;fill:#52655f}
+    </style>
+  </defs>
+  <rect width="1600" height="1100" fill="#f4f5f2"/>
+  <text x="70" y="62" class="title">停滞钟城｜城市总平面图 v0.1</text>
+  <text x="70" y="91" class="subtitle">第一阶段灰盒基线 · 1 Unity unit = 1 m · 北向钟塔 / 南向东门</text>
+
+  <rect x="70" y="125" width="1020" height="900" rx="2" fill="url(#minorGrid)" stroke="#9aa4a2" stroke-width="1.5"/>
+  <rect x="70" y="125" width="1020" height="900" fill="url(#grid)" opacity="0.9"/>
+
+  <!-- outer distant city mass -->
+  <path d="M170 205L275 170L380 200L465 155L600 185L725 145L845 190L970 160L1030 230L1005 420L950 475L970 650L1015 760L950 900L820 930L720 900L590 965L455 920L325 945L190 875L135 720L165 570L120 400Z"
+        fill="#596572" opacity="0.10" stroke="#596572" stroke-width="2" stroke-dasharray="10 8"/>
+  <text x="122" y="224" class="small">纯远景城市包络 / 不可达</text>
+
+  <!-- zones -->
+  <path d="M485 855L655 855L690 930L640 991L500 991L450 930Z" fill="#c9c0aa" opacity="0.72" stroke="#6f7778" stroke-width="2"/>
+  <text x="508" y="915" class="zone">Z01 东门入口庭院</text>
+  <text x="524" y="942" class="small">44 × 34 m · Y 0</text>
+
+  <path d="M420 630L520 590L645 625L700 742L648 850L485 850L400 765Z" fill="#b8afa0" opacity="0.68" stroke="#6f7778" stroke-width="2"/>
+  <text x="440" y="706" class="zone">Z02 下层维修街区</text>
+  <text x="458" y="733" class="small">72 × 86 m · Y 4–8</text>
+
+  <rect x="530" y="495" width="190" height="128" rx="18" fill="#91a9a4" opacity="0.58" stroke="#52655f" stroke-width="2.5"/>
+  <ellipse cx="625" cy="558" rx="53" ry="34" fill="#b8d0d0" opacity="0.78" stroke="#607b78" stroke-width="1.5"/>
+  <text x="545" y="525" class="zone">Z03 中央积水庭院</text>
+  <text x="558" y="610" class="small">48 × 42 m · Y 12</text>
+
+  <path d="M420 265L565 242L690 292L755 410L700 492L535 485L430 408Z" fill="#a7aeb0" opacity="0.58" stroke="#596572" stroke-width="2.5"/>
+  <text x="467" y="345" class="zone">Z04 上层交错桥区</text>
+  <text x="490" y="372" class="small">96 × 128 m · Y 20–32</text>
+
+  <rect x="470" y="168" width="230" height="98" rx="12" fill="#c9c0aa" opacity="0.88" stroke="#713a3d" stroke-width="3"/>
+  <text x="498" y="207" class="zone">Z05 巨钟塔前庭</text>
+  <text x="527" y="234" class="small">60 × 46 m · Y 36</text>
+
+  <!-- clock tower -->
+  <rect x="505" y="113" width="160" height="58" fill="#9b7a3f" opacity="0.30" stroke="#713a3d" stroke-width="3"/>
+  <circle cx="585" cy="110" r="48" fill="#e1d9c9" stroke="#9b7a3f" stroke-width="5"/>
+  <line x1="585" y1="110" x2="585" y2="78" stroke="#273136" stroke-width="4"/>
+  <line x1="585" y1="110" x2="558" y2="96" stroke="#273136" stroke-width="4"/>
+  <circle cx="585" cy="110" r="5" fill="#273136"/>
+  <text x="682" y="126" class="label">巨钟塔基座</text>
+  <text x="682" y="149" class="small">钟盘 Ø32 m / 塔顶 Y≈124</text>
+
+  <!-- playable route -->
+  <path d="M570 1010C570 975 566 953 570 923C560 884 510 849 500 808C485 760 470 714 505 676C535 642 605 626 625 584C648 538 603 493 564 455C522 414 505 366 535 326C555 300 620 283 625 247C627 228 606 208 585 202"
+        fill="none" stroke="#f3eee4" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M570 1010C570 975 566 953 570 923C560 884 510 849 500 808C485 760 470 714 505 676C535 642 605 626 625 584C648 538 603 493 564 455C522 414 505 366 535 326C555 300 620 283 625 247C627 228 606 208 585 202"
+        fill="none" stroke="#713a3d" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+
+  <!-- real side loop -->
+  <path d="M500 808C430 800 405 750 430 700C450 670 486 668 505 676" fill="none" stroke="#9b7a3f" stroke-width="5" stroke-dasharray="9 6"/>
+  <text x="315" y="782" class="small">第一阶段可进入短回环</text>
+  <line x1="430" y1="773" x2="448" y2="758" stroke="#5a666a"/>
+
+  <!-- reserved interfaces -->
+  <path d="M500 925L355 905" stroke="#596572" stroke-width="4" stroke-dasharray="7 7"/>
+  <path d="M720 558L860 550" stroke="#596572" stroke-width="4" stroke-dasharray="7 7"/>
+  <path d="M620 390L835 345" stroke="#596572" stroke-width="4" stroke-dasharray="7 7"/>
+  <path d="M585 168L585 125" stroke="#596572" stroke-width="4" stroke-dasharray="7 7"/>
+  <text x="250" y="899" class="small">预留城墙步道</text>
+  <text x="866" y="555" class="small">未来城区接口</text>
+  <text x="844" y="345" class="small">封闭横桥 / 远景</text>
+
+  <!-- bridge layers -->
+  <path d="M430 420C540 388 655 392 760 420" fill="none" stroke="#596572" stroke-width="18" opacity="0.70"/>
+  <path d="M375 330C500 290 700 312 865 270" fill="none" stroke="#596572" stroke-width="12" opacity="0.38" stroke-dasharray="24 10"/>
+  <text x="765" y="438" class="small">可玩主桥</text>
+  <text x="870" y="272" class="small">远景高桥</text>
+
+  <!-- north arrow and scale -->
+  <g transform="translate(1000 170)">
+    <text x="0" y="0" text-anchor="middle" class="zone">N</text>
+    <path d="M0 12L-10 44L0 37L10 44Z" fill="#273136"/>
+  </g>
+  <g transform="translate(115 985)">
+    <path d="M0 0H160" stroke="#273136" stroke-width="4"/>
+    <path d="M0 -7V7M80 -7V7M160 -7V7" stroke="#273136" stroke-width="3"/>
+    <text x="0" y="25" class="dim">0</text><text x="72" y="25" class="dim">20 m</text><text x="145" y="25" class="dim">40 m</text>
+  </g>
+
+  <!-- legend -->
+  <rect x="1130" y="125" width="400" height="900" fill="#eef0ed" stroke="#9aa4a2" stroke-width="1.5"/>
+  <text x="1170" y="178" class="zone">图例与施工摘要</text>
+  <line x1="1170" y1="207" x2="1270" y2="207" stroke="#713a3d" stroke-width="6"/><text x="1290" y="212" class="label">一级可玩主路径</text>
+  <line x1="1170" y1="247" x2="1270" y2="247" stroke="#9b7a3f" stroke-width="5" stroke-dasharray="9 6"/><text x="1290" y="252" class="label">可进入短支路</text>
+  <line x1="1170" y1="287" x2="1270" y2="287" stroke="#596572" stroke-width="4" stroke-dasharray="7 7"/><text x="1290" y="292" class="label">预留但封闭接口</text>
+  <rect x="1170" y="320" width="70" height="28" fill="#596572" opacity="0.12" stroke="#596572" stroke-dasharray="6 5"/><text x="1290" y="341" class="label">纯远景包络</text>
+
+  <text x="1170" y="400" class="zone">主路径节奏</text>
+  <text x="1170" y="434" class="label">Z01 展开：首次城市揭示</text>
+  <text x="1170" y="464" class="label">Z02 压缩：进入生活尺度</text>
+  <text x="1170" y="494" class="label">Z03 展开：最大连续平地</text>
+  <text x="1170" y="524" class="label">Z04 交替：桥区与垂直奇观</text>
+  <text x="1170" y="554" class="label">Z05 展开：纪念性抵达</text>
+
+  <text x="1170" y="615" class="zone">灰盒约束</text>
+  <text x="1170" y="651" class="small">• 主建筑按 4 m 网格吸附</text>
+  <text x="1170" y="679" class="small">• 主路径宽 3–5 m</text>
+  <text x="1170" y="707" class="small">• 可战斗桥面净宽 6 m</text>
+  <text x="1170" y="735" class="small">• Z03 连续平地约 28 × 24 m</text>
+  <text x="1170" y="763" class="small">• Z04 实际可玩桥面不超过两层</text>
+  <text x="1170" y="791" class="small">• Z05 暂不开放钟塔内部</text>
+
+  <text x="1170" y="850" class="zone">未锁定</text>
+  <text x="1170" y="885" class="small">步行时间、镜头 FOV、钟盘最终直径</text>
+  <text x="1170" y="913" class="small">与 Z04 悖论结构需进入 Unity 验证。</text>
+  <text x="1170" y="963" class="dim">DRAWING CC-1B-PLAN-001</text>
+  <text x="1170" y="988" class="dim">REV 0.1 / 2026-11-05</text>
+</svg>

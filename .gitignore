@@ -1,0 +1,45 @@
+# Unity generated folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+
+# IDE files
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Unity crash and temporary artifacts
+sysinfo.txt
+mono_crash.*.json
+*.tmp
+*.bak
+
+# Office lock files
+~$*
+
+# Extracted video frames are reproducible from the tracked walkthrough video
+**/VideoFrames/
+
+# Steam local development files
+steam_appid.txt
+
+# Local builds are not source files
+11_构建与发布/Builds/

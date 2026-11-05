@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2200" height="1500" viewBox="0 0 2200 1500">
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#dfe3e0" stroke-width="1"/></pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#713a3d"/></marker>
+    <style>
+      .title{font:700 38px 'Noto Sans SC','PingFang SC',sans-serif;fill:#273136}.sub{font:400 16px 'Noto Sans SC','PingFang SC',sans-serif;fill:#5a666a}.section{font:700 25px 'Noto Sans SC','PingFang SC',sans-serif;fill:#273136}.head{font:700 16px 'Noto Sans SC','PingFang SC',sans-serif;fill:#fff}.label{font:500 13px 'Noto Sans SC','PingFang SC',sans-serif;fill:#354146}.small{font:400 11px 'Noto Sans SC','PingFang SC',sans-serif;fill:#5a666a}.dim{font:600 11px 'IBM Plex Mono','SFMono-Regular',monospace;fill:#52655f}.stone{fill:#596572}.stone2{fill:#7a8589}.dial{fill:#e1d9c9;stroke:#9b7a3f;stroke-width:5}.route{fill:none;stroke:#713a3d;stroke-width:8}.distant{fill:none;stroke:#9b7a3f;stroke-width:14;stroke-dasharray:18 9}
+    </style>
+  </defs>
+  <rect width="2200" height="1500" fill="#f4f5f2"/>
+  <text x="65" y="58" class="title">停滞钟城｜巨钟塔与道路悖论施工图 v0.1</text>
+  <text x="65" y="89" class="sub">Hero 地标外部拆分 · Proxy/LOD 边界 · 普通几何实现的不可能道路</text>
+
+  <!-- clock section -->
+  <rect x="60" y="125" width="2080" height="760" fill="#f8f8f5" stroke="#9aa4a2"/>
+  <rect x="60" y="125" width="2080" height="52" fill="#273136"/>
+  <text x="82" y="158" class="head">A｜巨钟塔：正立面、侧立面、平面拆分与 LOD</text>
+  <text x="82" y="215" class="section">正立面</text>
+  <g transform="translate(80 235)">
+    <rect width="620" height="610" fill="url(#grid)" stroke="#9aa4a2"/>
+    <rect x="130" y="400" width="360" height="180" class="stone"/>
+    <path d="M240 580V505Q310 420 380 505V580" fill="#f4f5f2"/>
+    <rect x="180" y="235" width="260" height="165" class="stone2"/>
+    <rect x="120" y="90" width="380" height="185" class="stone"/>
+    <circle cx="310" cy="183" r="150" class="dial"/>
+    <g stroke="#354146" stroke-width="5"><line x1="310" y1="183" x2="310" y2="80"/><line x1="310" y1="183" x2="225" y2="140"/></g><circle cx="310" cy="183" r="8" fill="#354146"/>
+    <path d="M205 85L235 20L275 75L310 0L350 70L400 18L425 90" class="stone2"/>
+    <line x1="85" y1="580" x2="535" y2="580" stroke="#273136" stroke-width="3"/>
+    <g stroke="#52655f"><line x1="555" y1="580" x2="555" y2="400"/><line x1="548" y1="580" x2="562" y2="580"/><line x1="548" y1="400" x2="562" y2="400"/></g>
+    <text x="565" y="495" class="dim">20m 基座</text><text x="445" y="340" class="dim">主塔身 18m</text><text x="465" y="182" class="dim">钟盘 Ø32</text><text x="420" y="30" class="dim">塔冠 20m</text>
+    <text x="225" y="604" class="dim">基座宽 44 / 塔门 6×9</text>
+  </g>
+
+  <text x="735" y="215" class="section">侧立面与剖面</text>
+  <g transform="translate(730 235)">
+    <rect width="580" height="610" fill="url(#grid)" stroke="#9aa4a2"/>
+    <rect x="120" y="400" width="330" height="180" class="stone"/>
+    <rect x="160" y="235" width="250" height="165" class="stone2"/>
+    <rect x="105" y="90" width="360" height="185" class="stone"/>
+    <rect x="90" y="115" width="25" height="136" fill="#9b7a3f"/><rect x="115" y="108" width="42" height="150" fill="#e1d9c9"/>
+    <path d="M175 90L215 20L255 75L305 0L345 75L405 22L430 90" class="stone2"/>
+    <path d="M215 580V500Q285 425 355 500V580" fill="#f4f5f2"/>
+    <line x1="70" y1="580" x2="500" y2="580" stroke="#273136" stroke-width="3"/>
+    <text x="42" y="170" class="dim">钟盘厚 2.5</text><text x="210" y="604" class="dim">基座深 36 / 塔身深 28</text>
+    <path d="M285 420V275M285 235V120" stroke="#713a3d" stroke-width="4" stroke-dasharray="8 6"/><text x="305" y="360" class="small">内部只保留空体积</text><text x="305" y="380" class="small">第一阶段不建机芯</text>
+  </g>
+
+  <text x="1345" y="215" class="section">组件与 LOD</text>
+  <g transform="translate(1340 235)">
+    <rect width="760" height="610" fill="url(#grid)" stroke="#9aa4a2"/>
+    <g transform="translate(25 35)">
+      <rect x="0" y="0" width="165" height="110" class="stone"/><text x="12" y="132" class="label">Base / COL</text>
+      <rect x="205" y="0" width="130" height="110" class="stone2"/><text x="210" y="132" class="label">Shaft</text>
+      <circle cx="430" cy="55" r="53" class="dial"/><text x="390" y="132" class="label">Dial + Hands</text>
+      <path d="M535 100L560 25L590 80L625 10L655 82L695 25L720 100" class="stone2"/><text x="590" y="132" class="label">Crown</text>
+    </g>
+    <line x1="30" y1="205" x2="730" y2="205" stroke="#9aa4a2"/>
+    <text x="30" y="242" class="label">Proxy</text><rect x="120" y="220" width="150" height="82" fill="#596572"/><circle cx="195" cy="220" r="45" fill="#e1d9c9"/>
+    <text x="300" y="242" class="small">灰盒：6个大体块 + 塔门；钟盘独立</text>
+    <text x="30" y="345" class="label">LOD0</text><text x="120" y="345" class="small">0–80m：完整外部、刻度、塔门、扶壁</text>
+    <text x="30" y="385" class="label">LOD1</text><text x="120" y="385" class="small">80–180m：合并扶壁、简化窗洞、保留钟面</text>
+    <text x="30" y="425" class="label">LOD2</text><text x="120" y="425" class="small">180–400m：大体块、钟盘色块、塔冠剪影</text>
+    <text x="30" y="465" class="label">HLOD</text><text x="120" y="465" class="small">400m+：单合并网格，无碰撞</text>
+    <rect x="30" y="505" width="690" height="72" fill="#eef0ed" stroke="#9aa4a2"/>
+    <text x="48" y="532" class="label">始终保留：</text><text x="135" y="532" class="small">圆形轮廓、深色指针、塔冠主剪影。</text>
+    <text x="48" y="558" class="label">暂不制作：</text><text x="135" y="558" class="small">内部机芯、可进入楼层、钟声与指针动画。</text>
+  </g>
+
+  <!-- paradox section -->
+  <rect x="60" y="910" width="2080" height="520" fill="#f8f8f5" stroke="#9aa4a2"/>
+  <rect x="60" y="910" width="2080" height="52" fill="#273136"/>
+  <text x="82" y="943" class="head">B｜道路悖论：两段独立远景桥 + 中央遮挡塔</text>
+  <text x="82" y="1005" class="section">平面 / 实际几何</text>
+  <g transform="translate(80 1025)">
+    <rect width="970" height="365" fill="url(#grid)" stroke="#9aa4a2"/>
+    <rect x="430" y="90" width="160" height="160" class="stone"/>
+    <path d="M70 235L430 170" class="distant"/><path d="M590 160L900 95" class="distant"/>
+    <path d="M120 330L360 285L500 295L720 260" class="route"/>
+    <circle cx="350" cy="285" r="10" fill="#9b7a3f"/><path d="M350 285L505 190" stroke="#9b7a3f" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+    <path d="M430 170L450 166M590 160L570 164" stroke="#713a3d" stroke-width="7"/>
+    <text x="70" y="215" class="label">Bridge_A / Y44</text><text x="735" y="82" class="label">Bridge_B / Y52</text><text x="450" y="80" class="label">ParadoxTower 12×12</text>
+    <text x="265" y="323" class="label">标准观察点</text><text x="430" y="275" class="small">桥端各深入塔后 ≥2m</text>
+    <text x="665" y="330" class="small">深红：可玩主桥 / 赭金：无碰撞远景桥</text>
+  </g>
+
+  <text x="1085" y="1005" class="section">立面 / 投影视觉</text>
+  <g transform="translate(1080 1025)">
+    <rect width="1020" height="365" fill="url(#grid)" stroke="#9aa4a2"/>
+    <path d="M50 295Q220 230 425 270" class="distant"/><path d="M595 180Q780 105 970 155" class="distant"/>
+    <rect x="425" y="75" width="170" height="255" class="stone"/>
+    <path d="M20 330Q260 300 480 320Q710 340 1000 270" class="route"/>
+    <g stroke="#52655f" stroke-dasharray="6 5"><line x1="50" y1="295" x2="970" y2="155"/><line x1="50" y1="310" x2="970" y2="170"/></g>
+    <text x="45" y="225" class="dim">Bridge_A Y44</text><text x="790" y="95" class="dim">Bridge_B Y52</text><text x="440" y="60" class="label">遮挡塔高 28m</text>
+    <rect x="655" y="235" width="325" height="95" fill="#eef0ed" stroke="#9aa4a2"/>
+    <text x="672" y="260" class="label">验收安全量</text><text x="672" y="282" class="small">观察点左右移动 3m：断面仍不可见</text><text x="672" y="303" class="small">其他角度：可读为两座桥，但不穿帮</text><text x="672" y="324" class="small">无需传送、固定镜头或非欧代码</text>
+  </g>
+
+  <text x="65" y="1470" class="small">图纸边界：钟盘固定时刻仍待叙事确认；所有坐标、遮挡与 LOD 距离需在 Unity 灰盒中复核。</text>
+  <text x="1710" y="1470" class="dim">CC-1D-LANDMARK-001 / REV 0.1 / 2026-11-05</text>
+</svg>

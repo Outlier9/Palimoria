@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#d9ddda" stroke-width="1"/></pattern>
+    <style>
+      .title{font:700 34px 'Noto Sans SC','PingFang SC',sans-serif;fill:#273136}.sub{font:400 16px 'Noto Sans SC','PingFang SC',sans-serif;fill:#5a666a}.zone{font:700 19px 'Noto Sans SC','PingFang SC',sans-serif;fill:#273136}.label{font:500 14px 'Noto Sans SC','PingFang SC',sans-serif;fill:#354146}.small{font:400 12px 'Noto Sans SC','PingFang SC',sans-serif;fill:#5a666a}.dim{font:600 12px 'IBM Plex Mono','SFMono-Regular',monospace;fill:#52655f}
+    </style>
+  </defs>
+  <rect width="1600" height="900" fill="#f4f5f2"/>
+  <text x="70" y="62" class="title">停滞钟城｜主路径高度剖面图 v0.1</text>
+  <text x="70" y="91" class="sub">从南侧东门向北侧钟塔展开 · 水平与垂直比例为设计表达，不用于直接量取</text>
+  <rect x="70" y="130" width="1460" height="650" fill="url(#grid)" stroke="#9aa4a2"/>
+
+  <!-- elevation references -->
+  <g stroke="#9aa4a2" stroke-dasharray="6 6">
+    <line x1="115" y1="690" x2="1480" y2="690"/><line x1="115" y1="610" x2="1480" y2="610"/><line x1="115" y1="530" x2="1480" y2="530"/><line x1="115" y1="450" x2="1480" y2="450"/><line x1="115" y1="370" x2="1480" y2="370"/><line x1="115" y1="290" x2="1480" y2="290"/>
+  </g>
+  <text x="82" y="695" class="dim">Y 0</text><text x="78" y="615" class="dim">Y 8</text><text x="72" y="535" class="dim">Y 16</text><text x="72" y="455" class="dim">Y 24</text><text x="72" y="375" class="dim">Y 32</text><text x="72" y="295" class="dim">Y 40</text>
+
+  <!-- distant mass silhouettes -->
+  <path d="M110 690V565L150 565V500L185 500V595L240 595V540L275 540V690M330 690V515L380 515V455L420 455V590L470 590V690M515 690V440L555 440V370L600 370V510L650 510V690M720 690V390L770 390V300L820 300V450L880 450V690M960 690V330L1010 330V225L1060 225V405L1120 405V690M1230 690V315L1290 315V185L1360 185V690" fill="#596572" opacity="0.13"/>
+
+  <!-- terrain/path section -->
+  <path d="M115 690L225 690L285 650L420 650L500 610L650 570L720 530L820 490L900 450L1020 410L1090 370L1230 330L1360 330L1455 350L1480 780L115 780Z" fill="#c9c0aa" opacity="0.70" stroke="#6f7778" stroke-width="2"/>
+  <path d="M115 690L225 690L285 650L420 650L500 610L650 570L720 530L820 490L900 450L1020 410L1090 370L1230 330L1360 330" fill="none" stroke="#713a3d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- zones -->
+  <g>
+    <line x1="115" y1="720" x2="285" y2="720" stroke="#713a3d" stroke-width="5"/><text x="140" y="752" class="zone">Z01 东门</text><text x="155" y="773" class="small">展开 / Y 0</text>
+    <line x1="285" y1="720" x2="590" y2="720" stroke="#9b7a3f" stroke-width="5"/><text x="350" y="752" class="zone">Z02 维修街区</text><text x="380" y="773" class="small">压缩 / Y 4–8</text>
+    <line x1="590" y1="720" x2="760" y2="720" stroke="#52655f" stroke-width="5"/><text x="610" y="752" class="zone">Z03 积水庭院</text><text x="635" y="773" class="small">展开 / Y 12</text>
+    <line x1="760" y1="720" x2="1160" y2="720" stroke="#596572" stroke-width="5"/><text x="850" y="752" class="zone">Z04 交错桥区</text><text x="890" y="773" class="small">抬升 / Y 20–32</text>
+    <line x1="1160" y1="720" x2="1360" y2="720" stroke="#713a3d" stroke-width="5"/><text x="1190" y="752" class="zone">Z05 钟塔前庭</text><text x="1230" y="773" class="small">抵达 / Y 36</text>
+  </g>
+
+  <!-- transition gates -->
+  <path d="M225 690V610Q255 570 285 610V650" fill="none" stroke="#596572" stroke-width="12"/>
+  <path d="M500 610V535Q545 485 590 535V590" fill="none" stroke="#596572" stroke-width="12"/>
+  <path d="M720 530V455Q755 415 790 455V505" fill="none" stroke="#596572" stroke-width="10"/>
+  <path d="M1090 370V290Q1130 245 1170 290V350" fill="none" stroke="#596572" stroke-width="12"/>
+  <text x="206" y="586" class="small">东门厚拱</text><text x="492" y="510" class="small">低拱后展开</text><text x="715" y="430" class="small">桥下上行</text><text x="1082" y="266" class="small">钟塔门楼</text>
+
+  <!-- clock tower and face -->
+  <rect x="1330" y="150" width="115" height="180" fill="#596572" opacity="0.45" stroke="#273136" stroke-width="2"/>
+  <circle cx="1388" cy="190" r="74" fill="#e1d9c9" stroke="#9b7a3f" stroke-width="5"/>
+  <line x1="1388" y1="190" x2="1388" y2="140" stroke="#273136" stroke-width="5"/><line x1="1388" y1="190" x2="1348" y2="170" stroke="#273136" stroke-width="5"/>
+  <text x="1262" y="105" class="zone">巨钟 Ø32 m</text><text x="1255" y="128" class="small">钟心 Y≈86 / 塔顶 Y≈124</text>
+
+  <!-- player markers and sight lines -->
+  <g fill="#273136">
+    <circle cx="170" cy="666" r="7"/><rect x="164" y="672" width="12" height="18"/>
+    <circle cx="450" cy="626" r="7"/><rect x="444" y="632" width="12" height="18"/>
+    <circle cx="665" cy="546" r="7"/><rect x="659" y="552" width="12" height="18"/>
+    <circle cx="930" cy="426" r="7"/><rect x="924" y="432" width="12" height="18"/>
+    <circle cx="1245" cy="306" r="7"/><rect x="1239" y="312" width="12" height="18"/>
+  </g>
+  <g stroke="#9b7a3f" stroke-width="1.5" stroke-dasharray="6 5" opacity="0.8">
+    <line x1="170" y1="666" x2="1388" y2="190"/><line x1="450" y1="626" x2="1388" y2="190"/><line x1="665" y1="546" x2="1388" y2="190"/><line x1="930" y1="426" x2="1388" y2="190"/><line x1="1245" y1="306" x2="1388" y2="190"/>
+  </g>
+
+  <!-- callouts -->
+  <text x="140" y="640" class="dim">V01</text><text x="420" y="600" class="dim">V03</text><text x="635" y="520" class="dim">V04</text><text x="900" y="400" class="dim">V05</text><text x="1215" y="280" class="dim">V06</text>
+  <rect x="90" y="805" width="1420" height="58" fill="#eef0ed" stroke="#9aa4a2"/>
+  <text x="115" y="832" class="label">坡度原则：</text><text x="210" y="832" class="small">常规坡道 1:12～1:10；短距离不陡于 1:8；每上升约 4–8 m 提供一次平台、转角或空间展开。</text>
+  <text x="115" y="855" class="label">镜头原则：</text><text x="210" y="855" class="small">7 m 跟随相机通过门洞时保留 ≥4 m 安全净空；钟盘占屏比例需进入 Unity 后复核。</text>
+  <text x="1300" y="850" class="dim">CC-1B-SEC-001 / REV 0.1</text>
+</svg>
