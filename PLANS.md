@@ -15,14 +15,17 @@ Deliver a technically reliable Clock City stage-one blockout in which the third-
 - CharacterController route validation reaches Z05.
 - Z02→Z03 and Z04→Z05 approach problems reported by the project owner have been corrected in the generator.
 - Day and dusk review screenshots and a continuous walkthrough are available.
+- Unity MCP relay is configured for the project.
+- `palimoria_get_project_state` and the preview-gated `palimoria_rebuild_clock_city` tools are implemented and protocol-tested.
 
 ## Active work
 
-1. Install and approve Unity MCP for the Palimoria Unity project.
-2. Add the first safe project-specific Unity MCP tool: `palimoria_get_project_state`.
-3. Add EditMode tests for stable Clock City control points and generator invariants.
-4. Complete a normal local manual walkthrough for camera comfort and route readability.
-5. Continue only evidence-based blockout corrections; do not add gameplay or final art assets.
+1. ✅ Install and configure Unity MCP for the Palimoria Unity project.
+2. ✅ Add safe project-specific state and preview-gated rebuild tools.
+3. ⬜ Add `palimoria_validate_clock_city_route` with bounded start/status results.
+4. ⬜ Add EditMode tests for stable Clock City control points and generator invariants.
+5. 🔵 Complete a normal local manual walkthrough for camera comfort and route readability.
+6. Continue only evidence-based blockout corrections; do not add gameplay or final art assets.
 
 ## First MCP tool set
 
@@ -53,7 +56,7 @@ Deferred until asset and build requirements are defined:
 
 - The project currently reports Built-in Render Pipeline while product documentation targets URP; migration requires a separate approved task.
 - Human camera comfort and final effect-image similarity remain subjective checks.
-- Unity MCP direct connections require one-time approval inside the Unity Editor.
+- Unity MCP direct connections require approval inside the Unity Editor and can be revoked after script-domain reloads.
 - Generated character assets are not production-ready without a Blender and Unity validation pass.
 
 ## Out of scope now
