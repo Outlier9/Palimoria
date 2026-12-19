@@ -2,48 +2,44 @@
 
 ## Project
 
-- Unity project: `05_Unity项目/PalimoriaDemo`
-- Required editor: Unity `6000.3.23f1`
-- Technology: C#, Unity, Git, Git LFS
+- Current project: `Stagnant-Clock-City`
+- Current production route: browser 3D runtime + Blender content creation
+- Technology: JavaScript, Three.js, Vite, WebGL, Blender, Playwright, Git, Git LFS
 - First release target: Steam Windows x86-64
 - Current scope: a controlled vertical-slice Demo, not a full open world
-- Current world task: first-stage blockout and validation of Clock City
+- Current world task: continue building and validating the Stagnant Clock City 3D exploration world
+- Unity development is discontinued. `05_Unity项目/PalimoriaDemo` is retained only as historical reference.
 
 ## Before editing
 
-- Read `git status`, this file, the relevant project documentation, and the Unity department Notion page.
+- Read `git status`, this file, the relevant project documentation, and the current 3D production/development Notion page.
 - Preserve user changes. Never overwrite a dirty scene or generated asset without checking its current values and generator source.
 - Do not change confirmed gameplay, world rules, target player, technology stack, or Demo scope without product confirmation.
 - Prefer the smallest change that satisfies the current acceptance criteria.
-- Keep Unity development, visual design, 3D asset production, and game-design decisions as separate outcomes.
+- Keep browser implementation, visual design, Blender asset production, and game-design decisions as separate outcomes.
 
-## Unity implementation
+## Current implementation
 
-- Keep runtime code simple, testable, and maintainable.
+- Keep browser runtime code simple, testable, and maintainable.
 - Gradually separate Player, Combat, Enemy, Encounter, Vocabulary, UI, and Save responsibilities.
-- Use ScriptableObject for static configuration and versioned JSON for small learning/save records.
+- Use versioned JSON for small configuration, learning, validation, and save records.
 - Do not permanently hard-code target words, enemy lists, or damage multipliers.
-- Preserve `.meta` files and Unity text serialization.
-- For generated scenes, update the generator rather than relying only on manual scene edits.
+- Preserve editable Blender sources and repeatable export scripts.
+- For generated scenes or assets, update the source/generator rather than relying only on manual edits to exported GLB or `dist`.
 
-## Unity verification
+## Browser and Blender verification
 
-- Confirm the required Unity version before work.
-- Wait for import and compilation to finish; report every compiler error.
-- Run the relevant EditMode tests when available.
-- Run the relevant PlayMode, route, or manual validation for behavior changes.
+- Run `npm run build` after implementation changes and report build failures or important warnings.
+- Run relevant Playwright route, control, screenshot, or performance checks for behavior changes.
+- Validate Blender source/export scripts when scene or model assets change.
 - For visual changes, capture the defined review viewpoints and a walkthrough when required.
 - A route that is merely technically passable is not accepted if its usable width or intended approach is unreasonable.
 - Report skipped verification explicitly. Do not mark work complete based only on successful compilation.
 
-## MCP safety
+## Historical Unity material
 
-- Prefer project-specific Unity MCP tools with structured inputs and outputs.
-- Read-only inspection tools may run by default.
-- Scene rebuild must have a preview/diff step and must refuse to overwrite unsaved user changes.
-- Tests and capture tools must restore Play Mode, time scale, and editor state on failure or timeout.
-- Do not expose tools for arbitrary C# execution, arbitrary menu execution, unrestricted deletion, shell execution, or URL imports.
-- Do not enable automatic approval for destructive Unity MCP tools.
+- Do not resume Unity implementation, Unity MCP work, EditMode tests, or Unity route validation unless the project owner explicitly changes the technical direction again.
+- Existing Unity files and test records may be consulted for historical route and spatial decisions.
 
 ## Assets
 
@@ -61,7 +57,7 @@
 
 ## Documentation and status
 
-- Update the Unity department Notion page after material implementation, verification, decisions, or milestone changes.
+- Update the relevant development or 3D production Notion page after material implementation, verification, decisions, or milestone changes.
 - Use the project status vocabulary exactly: ⬜, 🟡, 🟠, 🔵, ✅, 🔴.
 - Only checked and accepted work may be marked ✅.
 - Update headquarters and the M0–M11 node table only when project stage or milestone state actually changes.
