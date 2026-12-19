@@ -1,7 +1,6 @@
 #if UNITY_EDITOR
 using Palimoria.ClockCity;
 using UnityEditor;
-using UnityEditor.SceneManagement;
 using UnityEngine;
 
 namespace Palimoria.EditorTools
@@ -9,7 +8,7 @@ namespace Palimoria.EditorTools
     [InitializeOnLoad]
     public static class ClockCityRouteValidationMenu
     {
-        private const string ScenePath = "Assets/_Palimoria/Environment/ClockCity/Scenes/ClockCity_Blockout.unity";
+        public const string ScenePath = "Assets/_Palimoria/Environment/ClockCity/Scenes/ClockCity_Blockout.unity";
         private const string PendingKey = "Palimoria.ClockCity.RouteValidationPending";
 
         static ClockCityRouteValidationMenu()
@@ -21,24 +20,35 @@ namespace Palimoria.EditorTools
         [MenuItem("Palimoria/Clock City/Run CharacterController Route Validation")]
         public static void Run()
         {
+            if (!TryRun(out string error))
+            {
+                Debug.LogWarning(error);
+            }
+        }
+
+        public static bool TryRun(out string error)
+        {
             if (EditorApplication.isPlayingOrWillChangePlaymode)
             {
-                Debug.LogWarning("Stop Play mode before starting Clock City route validation.");
-                return;
+                error = "Stop Play mode before starting Clock City route validation.";
+                return false;
             }
 
-            EditorSceneManager.OpenScene(ScenePath, OpenSceneMode.Single);
+            UnityEditor.SceneManagement.EditorSceneManager.OpenScene(
+                ScenePath,
+                UnityEditor.SceneManagement.OpenSceneMode.Single);
             ClockCityRouteValidationRunner runner = Object.FindFirstObjectByType<ClockCityRouteValidationRunner>(FindObjectsInactive.Include);
             if (runner == null)
             {
-                GameObject player = GameObject.Find("PlayerProxy_2m");
-                runner = player.AddComponent<ClockCityRouteValidationRunner>();
+                error = "Clock City scene is missing ClockCityRouteValidationRunner. Rebuild the approved blockout before validation.";
+                return false;
             }
-            runner.enabled = true;
-            EditorUtility.SetDirty(runner);
-            EditorSceneManager.MarkSceneDirty(runner.gameObject.scene);
-            EditorSceneManager.SaveScene(runner.gameObject.scene);
+
+            runner.enabled = false;
+            EditorPrefs.SetBool(PendingKey, true);
             EditorApplication.isPlaying = true;
+            error = string.Empty;
+            return true;
         }
 
         private static void OnPlayModeStateChanged(PlayModeStateChange state)
@@ -57,9 +67,13 @@ namespace Palimoria.EditorTools
             ClockCityRouteValidationRunner runner = Object.FindFirstObjectByType<ClockCityRouteValidationRunner>(FindObjectsInactive.Include);
             if (runner == null)
             {
-                GameObject player = GameObject.Find("PlayerProxy_2m");
-                runner = player.AddComponent<ClockCityRouteValidationRunner>();
+                Debug.LogError("Clock City route validation could not start because its runner is missing.");
+                EditorPrefs.DeleteKey(PendingKey);
+                EditorApplication.isPlaying = false;
+                return;
             }
+
+            EditorPrefs.DeleteKey(PendingKey);
             runner.enabled = true;
         }
     }

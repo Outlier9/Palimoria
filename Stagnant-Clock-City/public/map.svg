@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="840" viewBox="0 0 1140 840">
+<title>停滞钟城 · 五区导览与维修街详图</title>
+<defs>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#785f43" stroke-opacity=".12"/></pattern>
+<pattern id="stair" width="1" height="1.7" patternUnits="userSpaceOnUse"><path d="M0 0H1" stroke="#95745e" stroke-width=".65"/></pattern>
+<g id="street">
+<path fill="#fff6d9" d="M-36 -100H12V-40H-36Z"/>
+<path fill="#b4ada0" stroke="#877d6d" stroke-width=".22" d="M-36 -100H-4V-84H-16V-78H-36Z M4 -100H12V-75H4Z M-8 -75H12V-40H-8V-44H2V-54H-8Z M-36 -78H-32V-54H-36Z M-36 -54H-16V-40H-36Z"/>
+<path fill="#e4c997" stroke="#9d7346" stroke-width=".45" d="M-16 -67.3V-74H-28V-67.3M-28 -64.7V-58H-16V-64.7 M-8 -50.3V-54H2V-44H-8V-47.7"/>
+<path fill="none" stroke="#a56a23" stroke-width=".55" stroke-dasharray="1.35 .65" d="M-12 -56H-30V-76H-12 M-30 -66H-12 M-12 -49H-3"/>
+</g>
+<path id="streetRoute" d="M-12 -40V-80H0V-100" stroke="#843539" fill="none"/>
+</defs>
+<rect width="1140" height="840" fill="#eee5cd"/>
+<rect x="11" y="11" width="1118" height="818" fill="url(#grid)" stroke="#947856" stroke-width="2"/>
+<path fill="none" stroke="#ac9169" d="M18 18H1122V822H18Z M565 40V800 M32 112H540 M590 112H1106"/>
+<g font-family="'Songti SC',serif" fill="#343634">
+<g font-size="36" font-weight="bold" letter-spacing="5"><text x="48" y="86">停滞钟城</text><text x="610" y="86">下层维修街区</text></g>
+<g font-family="Georgia" fill="#89473b" font-size="17" letter-spacing="4"><text x="268" y="83">PALIMORIA</text><text x="934" y="83">Z 02</text></g>
+<g transform="translate(222 707) scale(1.8)">
+<path fill="#fff6d9" stroke="#7c7263" d="M-22 52H22V14H0L-8 -40H12V-100H4V-120H24V-162H6V-182H3.5V-208H25V-222H23.5V-240H28V-254H50V-296H-10V-254H12V-240H16.5L8.4 -222H-5V-208H-3.5V-182H-6V-162H-24V-120H-4V-100H-36V-40H-16L-8 14H-22Z"/>
+<use href="#street"/>
+<path stroke="#aa782d" fill="none" stroke-width="1.4" stroke-dasharray="2 1" d="M6 14V-30"/>
+<path fill="url(#stair)" d="M-6 -182H6V-162H-6Z M16.5 -240H23.5V-222H8.4Z"/>
+<path fill="#b4ada0" stroke="#877d6d" stroke-width=".6" d="M-2 -311H42V-296H-2Z M-22 30H-4V38H-22Z M4 30H22V38H4Z"/>
+<g stroke-width="1.8"><use href="#streetRoute"/><path fill="none" stroke="#843539" d="M0 25L-4 14L-12 -40 M0 -100V-215H20V-293"/></g>
+<g fill="#843539" stroke="#fff6d9"><circle cy="25" r="3"/><circle cx="-12" cy="-66" r="3"/><circle cy="-141" r="3"/><circle cx="20" cy="-215" r="3"/><circle cx="20" cy="-293" r="3"/></g>
+</g>
+<path stroke="#987c52" stroke-width="1.5" d="M284 175H343 M281 330H343 M280 478H343 M263 628H343 M277 771H343"/>
+<g font-size="23">
+<text x="358" y="180">巨钟塔前庭</text><text x="358" y="335">上层交错桥区</text><text x="358" y="483">中央积水庭院</text><text x="358" y="633">下层维修街区</text><text x="358" y="776">东门入口庭院</text>
+</g>
+<g font-family="Georgia" font-size="18" fill="#89473b">
+<text x="358" y="208">05　+36 m</text><text x="358" y="363">04　+20–32 m</text><text x="358" y="511">03　+12 m</text><text x="358" y="661">02　+6 m</text><text x="358" y="804">01　±0 m</text>
+</g>
+<path d="M80 170L67 214L80 206L93 214Z" fill="#843539"/><text x="72" y="158" font-size="22">北</text>
+<path stroke="#423a33" stroke-width="3" d="M49 764V774M49 769H139 M139 764V774"/><text x="73" y="752" font-size="19">50 m</text>
+<g transform="translate(958 1066) scale(9)">
+<use href="#street"/><use href="#streetRoute" stroke-width=".65"/>
+</g>
+<g font-size="21" text-anchor="middle">
+<text x="958" y="153">往积水庭院 ↑</text>
+<text x="850" y="733">↑ 从东门上行</text>
+<text x="759" y="445">维修工坊</text><text x="931" y="612">民居</text>
+<text x="652" y="448" writing-mode="tb">后巷</text>
+</g>
+<g font-size="20">
+<path stroke="#843539" stroke-width="5" d="M606 782H651"/><text x="663" y="789">主路</text>
+<path stroke="#a56a23" stroke-width="4" stroke-dasharray="8 4" d="M743 782H788"/><text x="800" y="789">支路</text>
+<rect x="883" y="772" width="25" height="20" fill="#e4c997" stroke="#9d7346"/><text x="920" y="789">可进入室内</text>
+</g>
+</g></svg>

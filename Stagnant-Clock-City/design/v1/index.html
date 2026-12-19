@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <link rel="icon" href="data:,">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#13191f">
+  <title>停滞钟城 · Palimoria</title>
+  <link rel="stylesheet" href="/src/player.css">
+</head>
+<body>
+<main id="title">
+  <div class="signature">
+    <svg viewBox="0 0 64 76" width="42" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.3">
+      <circle cx="32" cy="38" r="26"/><circle cx="32" cy="38" r="22" stroke-dasharray="1 4.76" stroke-width="3"/>
+      <path d="M32 1L36 30 47 38 36 45 32 75 28 45 17 38 28 30Z M0 38H17 M47 38H64 M9 18L29 35 M35 35L48 20"/>
+      <circle cx="32" cy="38" r="4" fill="currentColor"/>
+    </svg>
+    PALIMORIA
+  </div>
+  <h1>停滞钟城</h1>
+  <p id="progress" aria-live="polite">载入城市…</p>
+  <button id="enter" hidden>进入钟城<svg width="36" height="14" viewBox="0 0 36 14" fill="none" stroke="currentColor"><path d="M0 7H35L26 1M35 7L26 13"/></svg></button>
+  <div class="tips">WASD 行走　 ·　 鼠标环视　 ·　 ESC 暂停与设置</div>
+</main>
+<aside id="hud" hidden>
+  <div id="mode"></div>
+  <div id="prompt"></div>
+  <article hidden><small></small><p></p></article>
+</aside>
+<section id="pause" hidden>
+  <div class="panel">
+    <small>PALIMORIA</small><h2>停滞钟城</h2>
+    <label>画面品质<select id="level"><option>低</option><option selected>中</option><option>高</option></select></label>
+    <label>视野角度<input type="range" id="fov" min="35" max="100" value="66"><output></output></label>
+    <label>鼠标灵敏度<input type="range" id="sense" min="10" max="200" value="75"><output></output></label>
+    <label>音量<input type="range" id="volume" min="0" max="100" value="55"><output></output></label>
+    <label>静音<input type="checkbox" id="mute"></label>
+    <p>WASD 行走　Shift 加速　空格 跳跃　R 回东门<br>E 交互　F 观察　M 地图　H 隐藏界面<br>P 摄影／返回　空格上升　Q 下降　滚轮变焦</p>
+    <button id="resume">继续探索</button>
+  </div>
+</section>
+<section id="map" hidden><img src="/map.svg" alt="停滞钟城地图"><button>M　收起地图</button></section>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

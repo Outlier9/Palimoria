@@ -1,7 +1,7 @@
 # Palimoria current implementation plan
 
 Status: 🟡 Active
-Updated: 2026-11-06
+Updated: 2026-11-07
 
 ## Current outcome
 
@@ -22,7 +22,7 @@ Deliver a technically reliable Clock City stage-one blockout in which the third-
 
 1. ✅ Install and configure Unity MCP for the Palimoria Unity project.
 2. ✅ Add safe project-specific state and preview-gated rebuild tools.
-3. ⬜ Add `palimoria_validate_clock_city_route` with bounded start/status results.
+3. 🟡 Add `palimoria_validate_clock_city_route` with bounded start/status results.
 4. ⬜ Add EditMode tests for stable Clock City control points and generator invariants.
 5. 🔵 Complete a normal local manual walkthrough for camera comfort and route readability.
 6. Continue only evidence-based blockout corrections; do not add gameplay or final art assets.

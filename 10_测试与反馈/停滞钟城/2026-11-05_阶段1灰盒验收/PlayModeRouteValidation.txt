@@ -2,26 +2,26 @@ Clock City CharacterController Play validation
 Unity: 6000.3.23f1
 Result: PASS
 Speed: 7.0 m/s
-Conclusion: PASS reached P11 in 55.47s position=(0.01,36.08,169.25)
+Conclusion: PASS reached P11 in 55.45s position=(0.01,36.08,169.25)
 
 Event log:
 START position=(0.00,0.08,-180.00)
 P01 reached total=3.47s segment=3.47s position=(0.00,0.08,-155.75)
-P02 reached total=8.31s segment=4.85s position=(-15.66,4.00,-125.66)
+P02 reached total=8.31s segment=4.85s position=(-15.65,4.00,-125.66)
 ZONE Z01 end=8.31s
-P03 reached total=12.54s segment=4.23s position=(-21.85,6.03,-96.69)
-P04 reached total=17.55s segment=5.00s position=(3.46,8.06,-72.52)
-P05 reached total=24.16s segment=6.61s position=(17.77,12.08,-28.71)
-ZONE Z02 end=24.16s
-P05A_StairFoot reached total=27.33s segment=3.17s position=(8.31,12.08,-8.67)
-P06 reached total=29.61s segment=2.28s position=(8.01,15.93,7.31)
-P07 reached total=34.74s segment=5.13s position=(-11.59,20.00,37.37)
-ZONE Z03 end=34.74s
-P08 reached total=39.80s segment=5.06s position=(3.68,26.08,69.33)
-P09 reached total=45.81s segment=6.01s position=(21.68,32.08,107.32)
-P09A_ForecourtRampTop reached total=48.09s segment=2.29s position=(12.43,35.92,120.39)
-P10 reached total=52.05s segment=3.96s position=(0.33,36.08,145.33)
-ZONE Z04 end=52.05s
-P11 reached total=55.47s segment=3.42s position=(0.01,36.08,169.25)
-ZONE Z05 end=55.47s
-PASS reached P11 in 55.47s position=(0.01,36.08,169.25)
+P03 reached total=12.54s segment=4.23s position=(-21.84,6.03,-96.73)
+P04 reached total=17.54s segment=5.00s position=(3.46,8.06,-72.52)
+P05 reached total=24.14s segment=6.60s position=(17.77,12.08,-28.71)
+ZONE Z02 end=24.14s
+P05A_StairFoot reached total=27.31s segment=3.17s position=(8.32,12.08,-8.67)
+P06 reached total=29.59s segment=2.28s position=(8.01,15.92,7.25)
+P07 reached total=34.72s segment=5.13s position=(-11.59,20.00,37.37)
+ZONE Z03 end=34.72s
+P08 reached total=39.78s segment=5.06s position=(3.68,26.08,69.32)
+P09 reached total=45.79s segment=6.01s position=(21.68,32.08,107.32)
+P09A_ForecourtRampTop reached total=48.07s segment=2.29s position=(12.43,35.92,120.39)
+P10 reached total=52.04s segment=3.96s position=(0.33,36.08,145.33)
+ZONE Z04 end=52.04s
+P11 reached total=55.45s segment=3.42s position=(0.01,36.08,169.25)
+ZONE Z05 end=55.45s
+PASS reached P11 in 55.45s position=(0.01,36.08,169.25)

@@ -1,0 +1,30 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>停滞钟城 · 五区原画与实机</title>
+<style>
+body{background:#151921;color:#f6eddb;font:16px/1.55 system-ui;margin:auto;width:min(94%,1460px)}header,nav,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}header,footer{justify-content:space-between}header{margin:2vh 0}h1{font:26px 'Songti SC',serif;letter-spacing:.12em}button{background:transparent;color:#ccbfa7;border:1px solid #575047;font:inherit;padding:6px 14px;cursor:pointer}button[aria-selected=true]{background:#ebdabc;color:#201a16}
+main{position:relative;aspect-ratio:16/9;width:min(100%,131vh);margin:auto;--p:50%;overflow:hidden;cursor:ew-resize;touch-action:none}
+img{position:absolute;width:100%;height:100%;object-fit:cover;pointer-events:none}#design{clip-path:inset(0 calc(100% - var(--p)) 0 0)}i{position:absolute;left:var(--p);top:0;bottom:0;border-left:2px solid #fff6dc;box-shadow:0 0 9px #101319}i:after{position:absolute;content:'↔';font:22px/36px system-ui;background:#fff6dc;color:#201919;text-align:center;width:36px;border-radius:50%;top:50%;left:-18px}
+footer{margin:15px auto;width:min(100%,131vh)}input{accent-color:#eed6a8;flex:1}p{text-align:center;color:#b9babc;font-size:14px}
+</style>
+<header><h1>停滞钟城 · 取景对照</h1><nav></nav></header>
+<main><img id="live" alt="实机截图"><img id="design" alt="原画"><i></i></main>
+<footer><button id="all">原画</button><input aria-label="原画所占比例" type="range" value="50"><button id="none">实机</button></footer>
+<p>拖动分界线查看差异。按 1–5 切换区域。游戏内使用相同数字键可以抵达这些机位。</p>
+<script>
+const $=s=>document.querySelector(s),names=['东门入口庭院','下层维修街区','中央积水庭院','上层交错桥区','巨钟塔前庭']
+function select(i){
+ let id='Z0'+(i+1)
+ $('#live').src='screenshots/'+id+'.jpg'
+ $('#design').src='../06_美术资源/地区设计/01_停滞钟城/02_细化设计/02_关键场景/01_环境效果图_v01/'+id+'_'+names[i]+'_v01.png'
+ document.querySelectorAll('nav button').forEach((e,j)=>e.setAttribute('aria-selected',i===j))
+}
+names.forEach((name,i)=>{let e=document.createElement('button');e.textContent=name;e.onclick=()=>select(i);$('nav').append(e)})
+function split(n){$('input').value=n;$('main').style.setProperty('--p',$('input').value+'%')}
+$('input').oninput=e=>split(e.target.value)
+$('#none').onclick=()=>split(0);$('#all').onclick=()=>split(100)
+$('main').onpointerdown=e=>{e.currentTarget.setPointerCapture(e.pointerId);slide(e)}
+function slide(e){let a=$('main').getBoundingClientRect();split(100*(e.clientX-a.left)/a.width)}
+$('main').onpointermove=e=>{if(e.buttons)slide(e)}
+onkeydown=e=>{if(/^[1-5]$/.test(e.key))select(Number(e.key)-1)}
+select(0)
+</script></html>
